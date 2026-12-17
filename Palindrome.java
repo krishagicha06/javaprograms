@@ -1,0 +1,1 @@
+//wajp to take input as string convert it into stringBuffer, reverse it and check whether it is a palindrome
